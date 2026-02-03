@@ -26,7 +26,7 @@
    - **Description**: Implement JWT Login, Register (optional/seed), and `/me` endpoint.
    - **Deliverables**: `POST /auth/token`, `GET /users/me`.
 
-4. - [ ] **PAD-SYS-000-FE-T04 — App Shell & Auth UI**
+4. - [x] **PAD-SYS-000-FE-T04 — App Shell & Auth UI**
    - **Type**: FE
    - **Description**: Setup React Query, Router, Tailwind, ShadCN. Implement Login page and Protected Route guard.
    - **Deliverables**: Login Screen, Main Layout.

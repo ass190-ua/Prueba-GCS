@@ -65,6 +65,22 @@
   - backend/app/presentation/api/v1/routers/users.py
 - **Notes**: Basic Auth (JWT) implemented and verified via curl. Seed script used to create test user.
 
+- **Date**: 2026-02-03
+- **Milestone**: Generated Implementation Plan PAD-SYS-000-FE-T04 (workflow: /plan-implementation-from-tickets)
+- **Artifacts**:
+  - specs/features/padel-reservation/plan_PAD-SYS-000-FE-T04.md
+
+- **Date**: 2026-02-03
+- **Milestone**: Executed plan PAD-SYS-000-FE-T04 (workflow: /execute-plan)
+- **Artifacts**:
+  - frontend/src/app/providers/AuthProvider.tsx
+  - frontend/src/app/router/AppRouter.tsx
+  - frontend/src/features/auth/components/LoginForm.tsx
+  - frontend/src/features/auth/pages/LoginPage.tsx
+- **Notes**: Frontend Auth (JWT) fully implemented. Login UI, Protected Routes, and Axios interceptor ready. Verified via build.
+
+
+
 
 
 
