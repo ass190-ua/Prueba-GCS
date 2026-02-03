@@ -1,0 +1,52 @@
+version: '3.8'
+
+services:
+  backend:
+    build: ./backend
+    container_name: padel-backend
+    ports:
+      - "8005:8000"
+    volumes:
+      - ./backend/app:/app/app
+    environment:
+      - DATABASE_URL=postgresql://user:password@db:5432/padel_db
+      - SECRET_KEY=dev_secret
+    depends_on:
+      - db
+    networks:
+      - padel-network
+
+  frontend:
+    build: ./frontend
+    container_name: padel-frontend
+    ports:
+      - "5188:5173"
+    volumes:
+      - ./frontend/src:/app/src
+    environment:
+      - VITE_API_BASE_URL=http://localhost:8005
+    depends_on:
+      - backend
+    networks:
+      - padel-network
+
+  db:
+    image: postgres:15-alpine
+    container_name: padel-db
+    ports:
+      - "5455:5432"
+    environment:
+      - POSTGRES_USER=user
+      - POSTGRES_PASSWORD=password
+      - POSTGRES_DB=padel_db
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - padel-network
+
+networks:
+  padel-network:
+    driver: bridge
+
+volumes:
+  postgres_data:
