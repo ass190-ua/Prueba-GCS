@@ -21,7 +21,7 @@
    - **Scope**: `users` (id, email, password_hash, role).
    - **Dependencies**: T01
 
-3. - [ ] **PAD-SYS-000-BE-T03 — Basic Auth API**
+3. - [x] **PAD-SYS-000-BE-T03 — Basic Auth API**
    - **Type**: BE
    - **Description**: Implement JWT Login, Register (optional/seed), and `/me` endpoint.
    - **Deliverables**: `POST /auth/token`, `GET /users/me`.

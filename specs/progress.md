@@ -51,5 +51,21 @@
   - backend/alembic/
 - **Notes**: Users table created via Alembic. DB connection configured using `pydantic-settings`. Using `psycopg` (v3) driver.
 
+- **Date**: 2026-02-03
+- **Milestone**: Generated Implementation Plan PAD-SYS-000-BE-T03 (workflow: /plan-implementation-from-tickets)
+- **Artifacts**:
+  - specs/features/padel-reservation/plan_PAD-SYS-000-BE-T03.md
+
+- **Date**: 2026-02-03
+- **Milestone**: Executed plan PAD-SYS-000-BE-T03 (workflow: /execute-plan)
+- **Artifacts**:
+  - backend/app/core/security.py
+  - backend/app/application/auth_service.py
+  - backend/app/presentation/api/v1/routers/auth.py
+  - backend/app/presentation/api/v1/routers/users.py
+- **Notes**: Basic Auth (JWT) implemented and verified via curl. Seed script used to create test user.
+
+
+
 
 

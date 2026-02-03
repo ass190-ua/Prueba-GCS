@@ -13,6 +13,11 @@ class Settings(BaseSettings):
     POSTGRES_DB: str = "padel_db"
     DATABASE_URL: Optional[str] = None
 
+    # JWT
+    SECRET_KEY: str = "dev_secret" # Should be loaded from env in prod
+    ALGORITHM: str = "HS256"
+    ACCESS_TOKEN_EXPIRE_MINUTES: int = 30
+
     model_config = SettingsConfigDict(
         env_file=".env",
         env_ignore_empty=True,

@@ -21,6 +21,11 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+from app.presentation.api.v1.routers import auth, users
+
+app.include_router(auth.router, prefix="/api/v1/auth", tags=["auth"])
+app.include_router(users.router, prefix="/api/v1/users", tags=["users"])
+
 @app.get("/health")
 def health_check():
     # [Ticket: PAD-SYS-000-INFRA-T01]
