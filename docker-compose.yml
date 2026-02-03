@@ -7,9 +7,9 @@ services:
     ports:
       - "8005:8000"
     volumes:
-      - ./backend/app:/app/app
+      - ./backend:/app
     environment:
-      - DATABASE_URL=postgresql://user:password@db:5432/padel_db
+      - DATABASE_URL=postgresql+psycopg://user:password@db:5432/padel_db
       - SECRET_KEY=dev_secret
     depends_on:
       - db

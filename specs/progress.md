@@ -37,4 +37,19 @@
   - docker-compose.yml
 - **Notes**: Scaffolding complete. Docker verification failed locally (Context/File access error). User should verify `docker compose up --build`.
 
+- **Date**: 2026-02-03
+- **Milestone**: Generated Implementation Plan PAD-SYS-000-DB-T02 (workflow: /plan-implementation-from-tickets)
+- **Artifacts**:
+  - specs/features/padel-reservation/plan_PAD-SYS-000-DB-T02.md
+
+- **Date**: 2026-02-03
+- **Milestone**: Executed plan PAD-SYS-000-DB-T02 (workflow: /execute-plan)
+- **Artifacts**:
+  - backend/app/infrastructure/models/user.py
+  - backend/app/core/db.py
+  - backend/app/core/config.py
+  - backend/alembic/
+- **Notes**: Users table created via Alembic. DB connection configured using `pydantic-settings`. Using `psycopg` (v3) driver.
+
+
 

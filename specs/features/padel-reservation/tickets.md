@@ -15,7 +15,7 @@
    - **Description**: Initialize `backend/` (FastAPI) and `frontend/` (Vite) folders + `docker-compose.yml`. Configure Linters (Ruff, ESLint).
    - **Deliverables**: Working "Hello World" in Docker.
 
-2. - [ ] **PAD-SYS-000-DB-T02 — Database Setup & Auth Schema**
+2. - [x] **PAD-SYS-000-DB-T02 — Database Setup & Auth Schema**
    - **Type**: DB
    - **Description**: Setup PostgreSQL container, Alembic, and `users` table.
    - **Scope**: `users` (id, email, password_hash, role).
